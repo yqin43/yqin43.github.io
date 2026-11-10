@@ -5,17 +5,6 @@ draft = false
 
 [Google Scholar](https://scholar.google.com/citations?user=byAHud4AAAAJ&hl=en)
 
-### Preprints:
-1. [__M3OOD: Automatic Selection of Multimodal OOD Detectors.__](https://arxiv.org/abs/2508.11936) \
-__Yuehan Qin__, Li Li, Defu Cao, Tiankai Yang, Yue Zhao.
-
-2. [__ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models.__](https://arxiv.org/abs/2502.11059)\
-Shixuan Li†, Wei Yang†, Peiyu Zhang, Xiongye Xiao, Defu Cao, __Yuehan Qin__, Xiaole Zhang, Yue Zhao, Paul Bogdan.
-
-3. [__A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations.__](https://arxiv.org/abs/2505.14106) \
-Li Li, Peilin Cai, Ryan A Rossi, Franck Dernoncourt, Branislav Kveton, Junda Wu, Tong Yu, Linxin Song, Tiankai Yang, __Yuehan Qin__, Nesreen K Ahmed, Samyadeep Basu, Subhojyoti Mukherjee, Ruiyi Zhang, Zhengmian Hu, Bo Ni, Yuxiao Zhou, Zichao Wang, Yue Huang, Yu Wang, Xiangliang Zhang, Philip S Yu, Xiyang Hu, Yue Zhao.\
-MTI-LLM @ NeurIPS 2025 Spotlight
-
 ### Conference Papers:
 1. [__Memory Retrieval for Changing Preferences.__](https://arxiv.org/abs/2606.02976)\
 __Yuehan Qin__, Li Li, Linxin Song, Wei Yang, Jiate Li, Yuqing Yang, Yue Zhao.\
@@ -47,11 +36,23 @@ __🏆Best Paper Award__
 Sihan Chen†, Zhuangzhuang Qian†, Wingchun Siu†, Xingcan Hu, Jiaqi Li, Shawn Li, __Yuehan Qin__, Tiankai Yang, Zhuo Xiao, Wanghao Ye, Yichi Zhang, Yushun Dong, Yue Zhao.\
 WWW 2025 (Demo Track)
 
+3. [__A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations.__](https://arxiv.org/abs/2505.14106) \
+Li Li, Peilin Cai, Ryan A Rossi, Franck Dernoncourt, Branislav Kveton, Junda Wu, Tong Yu, Linxin Song, Tiankai Yang, __Yuehan Qin__, Nesreen K Ahmed, Samyadeep Basu, Subhojyoti Mukherjee, Ruiyi Zhang, Zhengmian Hu, Bo Ni, Yuxiao Zhou, Zichao Wang, Yue Huang, Yu Wang, Xiangliang Zhang, Philip S Yu, Xiyang Hu, Yue Zhao.\
+MTI-LLM @ NeurIPS 2025 Spotlight
+
+4. [__SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning__](https://arxiv.org/pdf/2610.11345) \
+Wei Yang, Shawn Li, __Yuehan Qin__, Yawei Wang, Mingxi Wang, Shixuan Li, Tiankai Yang, Jiate Li, Jesse Thomason, Xuezhe Ma, Yue Zhao.\
+TTCL @ NeurIPS 2026
+
 ### Journal Papers:
 1. [__Don’t Let It Hallucinate: Premise Verification via Retrieval-Augmented Logical Reasoning.__](https://arxiv.org/abs/2504.06438)\
 __Yuehan Qin__, Shawn Li, Yi Nian, Xinyan Velocity Yu, Yue Zhao, Xuezhe Ma.\
 TMLR 2026 \
 ER @ NeurIPS 2025
+
+1. [__M3OOD: Automatic Selection of Multimodal OOD Detectors.__](https://arxiv.org/abs/2508.11936) \
+__Yuehan Qin__, Li Li, Defu Cao, Tiankai Yang, Yue Zhao.\
+TNNLS 2026
 
 2. [__CMOOD: Concept-based Multi-label OOD Detection.__](https://arxiv.org/abs/2411.13578)\
 Zhendong Liu†, Yi Nian†, __Yuehan Qin__†, Henry Peng Zou, Li Li, Xiyang Hu.\
@@ -64,6 +65,10 @@ TMLR 2026
 4. [__Revealing racial-ethnic segregation with individual experienced segregation indices based on social media data: A case study in Los Angeles-Long Beach-Anaheim.__](https://www.sciencedirect.com/science/article/abs/pii/S0198971523000716)\
 Wu M., Liu X., __Qin Y.__, Huang Q.\
 Computers, Environment and Urban Systems 2023
+
+### Preprints:
+1. [__ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models.__](https://arxiv.org/abs/2502.11059)\
+Shixuan Li†, Wei Yang†, Peiyu Zhang, Xiongye Xiao, Defu Cao, __Yuehan Qin__, Xiaole Zhang, Yue Zhao, Paul Bogdan.
 
 <!-- ### 2022
 - __Qin Y.__, Zhang X., Zhao Z., Li Z., Yang C., Huang Q., 2021. Coupling relationship analysis of gold content using Gaofen-5 (GF-5) satellite hyperspectral remote sensing data: A potential method in Chahuazhai gold mining area, Qiubei County, SW China. _Remote Sensing_. 2022, 14, 109. https://doi.org/10.3390/rs14010109

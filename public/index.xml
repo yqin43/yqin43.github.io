@@ -20,10 +20,14 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://yqin43.github.io/publication/</guid>
       <description>Google Scholar
-Preprints: M3OOD: Automatic Selection of Multimodal OOD Detectors. Yuehan Qin, Li Li, Defu Cao, Tiankai Yang, Yue Zhao.
-ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models.
-Shixuan Li†, Wei Yang†, Peiyu Zhang, Xiongye Xiao, Defu Cao, Yuehan Qin, Xiaole Zhang, Yue Zhao, Paul Bogdan.
-A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations. Li Li, Peilin Cai, Ryan A Rossi, Franck Dernoncourt, Branislav Kveton, Junda Wu, Tong Yu, Linxin Song, Tiankai Yang, Yuehan Qin, Nesreen K Ahmed, Samyadeep Basu, Subhojyoti Mukherjee, Ruiyi Zhang, Zhengmian Hu, Bo Ni, Yuxiao Zhou, Zichao Wang, Yue Huang, Yu Wang, Xiangliang Zhang, Philip S Yu, Xiyang Hu, Yue Zhao.</description>
+Conference Papers: Memory Retrieval for Changing Preferences.
+Yuehan Qin, Li Li, Linxin Song, Wei Yang, Jiate Li, Yuqing Yang, Yue Zhao.
+NeurIPS 2026
+&amp;ldquo;Someone Hid It&amp;rdquo;: Query-Agnostic Black-Box Attacks on LLM-Based Retrieval.
+Jiate Li, Defu Cao, Li Li, Wei Yang, Yuehan Qin, Chenxiao Yu, Tiannuo Yang, Ryan A. Rossi, Yan Liu, Xiyang Hu, Yue Zhao.
+ICML 2026
+MetaOOD: Automatic Selection of OOD Detection Models.
+Yuehan Qin†, Yichi Zhang†, Yi Nian†, Xueying Ding, Yue Zhao</description>
     </item>
   </channel>
 </rss>
