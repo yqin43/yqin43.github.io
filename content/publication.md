@@ -44,6 +44,10 @@ MTI-LLM @ NeurIPS 2025 Spotlight
 Wei Yang, Shawn Li, __Yuehan Qin__, Yawei Wang, Mingxi Wang, Shixuan Li, Tiankai Yang, Jiate Li, Jesse Thomason, Xuezhe Ma, Yue Zhao.\
 TTCL @ NeurIPS 2026
 
+5. [__SAED-Net: Learning Spatial Dynamics through Amplitude–Phase Factorization for Weather Forecasting__](https://openreview.net/forum?id=ixU7x2HI1q&referrer=%5Bthe%20profile%20of%20Yuehan%20Qin%5D(%2Fprofile%3Fid%3D~Yuehan_Qin1))\
+Shixuan Li†, Wei Yang†, __Yuehan Qin__, Peiyu Zhang, Xiongye Xiao, Defu Cao, Xiaole Zhang, Yue Zhao, Paul Bogdan.\
+GSRVLM @ AAAI 2027
+
 ### Journal Papers:
 1. [__Don’t Let It Hallucinate: Premise Verification via Retrieval-Augmented Logical Reasoning.__](https://arxiv.org/abs/2504.06438)\
 __Yuehan Qin__, Shawn Li, Yi Nian, Xinyan Velocity Yu, Yue Zhao, Xuezhe Ma.\
@@ -67,8 +71,11 @@ Wu M., Liu X., __Qin Y.__, Huang Q.\
 Computers, Environment and Urban Systems 2023
 
 ### Preprints:
-1. [__ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models.__](https://arxiv.org/abs/2502.11059)\
-Shixuan Li†, Wei Yang†, Peiyu Zhang, Xiongye Xiao, Defu Cao, __Yuehan Qin__, Xiaole Zhang, Yue Zhao, Paul Bogdan.
+1. [__Foundation Modeling for Payment Intelligence: A Survey.__](https://arxiv.org/abs/2612.06555)\
+__Yuehan Qin__, Yingtong Dou, Chenxiao Yu, Jiate Li, Wei Yang, Zixiang Xu, Yue Zhao, Yuzhong Chen, Yiwei Cai.
+
+<!-- 1. [__ClimateLLM: Efficient Weather Forecasting via Frequency-Aware Large Language Models.__](https://arxiv.org/abs/2502.11059)\
+Shixuan Li†, Wei Yang†, Peiyu Zhang, Xiongye Xiao, Defu Cao, __Yuehan Qin__, Xiaole Zhang, Yue Zhao, Paul Bogdan. -->
 
 <!-- ### 2022
 - __Qin Y.__, Zhang X., Zhao Z., Li Z., Yang C., Huang Q., 2021. Coupling relationship analysis of gold content using Gaofen-5 (GF-5) satellite hyperspectral remote sensing data: A potential method in Chahuazhai gold mining area, Qiubei County, SW China. _Remote Sensing_. 2022, 14, 109. https://doi.org/10.3390/rs14010109

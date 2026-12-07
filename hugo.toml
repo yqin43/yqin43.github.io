@@ -11,7 +11,7 @@ hideFooter = true
 enabled = true
 title = " "
 subtitle = """
-I'm a Ph.D. candidate in the Computer Science Department at University of Southern California, advised by professor [Yue Zhao](https://viterbi-web.usc.edu/~yzhao010/). Previously, I received my B.S. in Computer Science and in Cartography & GIS from University of Wisconsin-Madison in 2022.
+I'm a Ph.D. candidate in the Computer Science Department at University of Southern California, advised by professor [Yue Zhao](https://viterbi-web.usc.edu/~yzhao010/). I’m currently at Meta Superintelligence Labs (FAIR Foundations), working on VLM post-training for spatial reasoning. Previously, I received my B.S. in Computer Science and in Cartography & GIS from University of Wisconsin-Madison in 2022.
 
 My research focuses on developing trustworthy and reliable AI systems under distribution shift, spanning machine learning, large language and multimodal models, and agentic AI.
 """
